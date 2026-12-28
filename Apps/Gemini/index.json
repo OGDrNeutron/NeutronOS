@@ -27,7 +27,7 @@
       "id": "gemini-games",
       "installedBytes": 4942998,
       "minNeutronOS": "0.5.6",
-      "name": "Games \u2014 Gemini",
+      "name": "Games — Gemini",
       "packageUrl": "Gemini-Games-0.1.0-review.5.napp",
       "permissions": [
         "filesystem",
@@ -129,6 +129,53 @@
       "poster": "posters/ios-studio.png",
       "size": 1247257,
       "sha256": "b7b869b88b4a2e629c01a2e369baffef640541c2325a104cedb8c0d8fdaa8c76"
+    },
+    {
+      "id": "ark-companion",
+      "version": "1.0.0",
+      "name": "NeutronArk",
+      "description": "Offline ARK: Survival Evolved 360.20 companion for Gemini. Campaign, creature tracking, maps, achievements and local admin controls.",
+      "platforms": [
+        "gemini"
+      ],
+      "architectures": [
+        "amd64"
+      ],
+      "category": "Games",
+      "debianDependencies": [
+        "bubblewrap",
+        "ydotool",
+        "python3"
+      ],
+      "osRequirements": {
+        "capabilities": {
+          "appstore-dependency-lifecycle": 1,
+          "controller-proxy": 1,
+          "gemini-geometry": 1,
+          "package-session": 1,
+          "shared-desktop-carousel": 1
+        },
+        "minimumVersion": "0.5.6",
+        "qtVersion": "6.8.2"
+      },
+      "permissions": [
+        "controller",
+        "graphics",
+        "filesystem",
+        "removable-storage"
+      ],
+      "minNeutronOS": "0.5.6",
+      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "developer": "NeutronOS",
+      "requiresDeveloperMode": false,
+      "icon": "icons/ark-companion.png",
+      "poster": "posters/ark-companion.png",
+      "size": 310345996,
+      "sha256": "45c00b22e437694bdfb974f21898ba5179721169a51a8fcb2d3b149f7ffe2b82",
+      "packageUrl": "https://github.com/OGDrNeutron/NeutronOS/releases/download/neutronark-1.0.0/NeutronArk-1.0.0.napp",
+      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
+      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
+      "appStoreManifestSignature": "signatures/NeutronArk-1.0.0.manifest.sig"
     }
   ]
 }
