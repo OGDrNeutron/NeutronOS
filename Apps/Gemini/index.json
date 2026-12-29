@@ -179,7 +179,7 @@
     },
     {
       "id": "neutronservermanager",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "Neutron Server Manager",
       "description": "Host Minecraft Bedrock, ARK: Survival Evolved and BeamMP servers on this console. Manage players, access, settings and backups. Requires Neutron Remote Management. BeamMP requires a server key.",
       "platforms": [
@@ -215,16 +215,18 @@
       ],
       "minNeutronOS": "0.5.5",
       "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "madeForNeutronOS": true,
+      "kind": "app",
       "developer": "NeutronOS",
       "requiresDeveloperMode": false,
       "icon": "icons/neutronservermanager.png",
       "poster": "posters/neutronservermanager.png",
-      "size": 1642576,
-      "sha256": "6b547d0a6548fae80a698747c2e3ef9e3c50bdf57078a241fa74e10155860f6a",
-      "packageUrl": "NeutronServerManager-1.0.0.napp",
+      "size": 1646101,
+      "sha256": "9e89dafe8b3767b4c0ac18928562a5d80777f75b9d71b6c3a26a8fe2761c5490",
+      "packageUrl": "NeutronServerManager-1.0.1.napp",
       "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
       "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
-      "appStoreManifestSignature": "signatures/NeutronServerManager-1.0.0.manifest.sig"
+      "appStoreManifestSignature": "signatures/NeutronServerManager-1.0.1.manifest.sig"
     }
   ]
 }
