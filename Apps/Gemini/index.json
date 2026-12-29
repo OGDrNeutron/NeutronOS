@@ -57,34 +57,6 @@
       }
     },
     {
-      "id": "gemini-update-recovery",
-      "name": "Update & Recovery Support",
-      "version": "0.5.8",
-      "description": "Signed exact-allowlist Security Policy v2 backend prerequisite. Install this before Gemini 0.5.8 in Settings Update.",
-      "developer": "NeutronOS",
-      "platforms": [
-        "gemini"
-      ],
-      "architectures": [
-        "amd64"
-      ],
-      "permissions": [],
-      "debianDependencies": [],
-      "dependencies": [
-        "Gemini 0.5.6; existing trusted App Store system-file installation"
-      ],
-      "category": "System",
-      "requiresDeveloperMode": false,
-      "minNeutronOS": "0.5.7",
-      "osRequirements": {
-        "minimumVersion": "0.5.7"
-      },
-      "packageUrl": "Gemini-Security-Update-Support-0.5.8.r1.napp",
-      "size": 18393,
-      "installedBytes": 66019,
-      "sha256": "0898dd626fe627c265b8012af6ac6446696dea44fad487ab418dbf24451fd396"
-    },
-    {
       "id": "ios-studio",
       "name": "iOS Studio",
       "version": "1.0.3",
