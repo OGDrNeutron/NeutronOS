@@ -151,7 +151,7 @@
     },
     {
       "id": "neutronservermanager",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "Neutron Server Manager",
       "description": "Host Minecraft Bedrock, ARK: Survival Evolved and BeamMP servers on this console. Manage players, access, settings and backups. Requires Neutron Remote Management. BeamMP requires a server key.",
       "platforms": [
@@ -193,12 +193,61 @@
       "requiresDeveloperMode": false,
       "icon": "icons/neutronservermanager.png",
       "poster": "posters/neutronservermanager.png",
-      "size": 1646101,
-      "sha256": "9e89dafe8b3767b4c0ac18928562a5d80777f75b9d71b6c3a26a8fe2761c5490",
-      "packageUrl": "NeutronServerManager-1.0.1.napp",
+      "size": 1646978,
+      "sha256": "e53799774bfe392ec3964fa5d68cfc90287b9b28abb24faa043b99789548359e",
+      "packageUrl": "NeutronServerManager-1.0.2.napp",
       "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
       "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
-      "appStoreManifestSignature": "signatures/NeutronServerManager-1.0.1.manifest.sig"
+      "appStoreManifestSignature": "signatures/NeutronServerManager-1.0.2.manifest.sig"
+    },
+    {
+      "id": "neutronremotesystems",
+      "version": "2.0.1",
+      "name": "Neutron Remote Management",
+      "description": "Control which apps may use the network or share services with your Tailscale devices. Review connections, traffic and temporary restrictions. Requires the NeutronOS Remote Management broker.",
+      "platforms": [
+        "gemini"
+      ],
+      "architectures": [
+        "amd64"
+      ],
+      "category": "Tools",
+      "debianDependencies": [
+        "bubblewrap",
+        "python3"
+      ],
+      "osRequirements": {
+        "minimumVersion": "0.5.5",
+        "qtVersion": "6.8.2",
+        "capabilities": {
+          "appstore-dependency-lifecycle": 1,
+          "controller-proxy": 1,
+          "package-session": 1,
+          "gemini-geometry": 1
+        }
+      },
+      "permissions": [
+        "controller",
+        "graphics",
+        "remote-service-management",
+        "network",
+        "package-discovery",
+        "security-audit"
+      ],
+      "minNeutronOS": "0.5.5",
+      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "madeForNeutronOS": true,
+      "kind": "app",
+      "developer": "NeutronOS",
+      "requiresDeveloperMode": false,
+      "icon": "icons/neutronremotesystems.png",
+      "poster": "posters/neutronremotesystems.png",
+      "size": 961581,
+      "sha256": "2695becb523218d6c02ace226660c167f0691dfe134378a2b9f122d32a0b5314",
+      "packageUrl": "NeutronRemoteManagement-2.0.1.napp",
+      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
+      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
+      "appStoreManifestSignature": "signatures/NeutronRemoteManagement-2.0.1.manifest.sig"
     }
   ]
 }
