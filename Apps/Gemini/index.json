@@ -248,6 +248,53 @@
       "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
       "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
       "appStoreManifestSignature": "signatures/NeutronRemoteManagement-2.0.1.manifest.sig"
+    },
+    {
+      "id": "neutronmailhosting",
+      "version": "1.0.0",
+      "name": "Mail Hosting",
+      "description": "Read and send mail, manage mailboxes and monitor the local Neutron Mail Hosting service.",
+      "platforms": [
+        "gemini"
+      ],
+      "architectures": [
+        "amd64"
+      ],
+      "category": "Productivity",
+      "debianDependencies": [
+        "python3",
+        "bubblewrap"
+      ],
+      "osRequirements": {
+        "minimumVersion": "0.5.5",
+        "qtVersion": "6.8.2",
+        "capabilities": {
+          "appstore-dependency-lifecycle": 1,
+          "controller-proxy": 1,
+          "package-session": 1,
+          "gemini-geometry": 1
+        }
+      },
+      "permissions": [
+        "controller",
+        "graphics",
+        "network",
+        "documents"
+      ],
+      "minNeutronOS": "0.5.5",
+      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "madeForNeutronOS": true,
+      "kind": "app",
+      "developer": "NeutronOS",
+      "requiresDeveloperMode": false,
+      "icon": "icons/neutronmailhosting.png",
+      "poster": "posters/neutronmailhosting.png",
+      "size": 191458,
+      "sha256": "21262471b06ef8e991ba143cab3b483c6b4ef057f49446168c26227312560081",
+      "packageUrl": "NeutronMailHosting-1.0.0.napp",
+      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
+      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
+      "appStoreManifestSignature": "signatures/NeutronMailHosting-1.0.0.manifest.sig"
     }
   ]
 }
