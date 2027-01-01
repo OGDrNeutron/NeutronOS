@@ -57,52 +57,6 @@
       }
     },
     {
-      "id": "ios-studio",
-      "name": "iOS Studio",
-      "version": "1.0.3",
-      "description": "Flutter and Flame development with the shared NeutronOS keyboard, Linux preview, secure IPA inspection and source export.",
-      "developer": "NeutronOS",
-      "category": "Development",
-      "platforms": [
-        "gemini"
-      ],
-      "architectures": [
-        "amd64"
-      ],
-      "permissions": [
-        "filesystem",
-        "controller",
-        "graphics",
-        "network"
-      ],
-      "debianDependencies": [
-        "python3",
-        "cmake",
-        "pkg-config",
-        "libqt6network6",
-        "clang",
-        "ninja-build",
-        "libgtk-3-dev",
-        "liblzma-dev",
-        "qml6-module-qtwayland-compositor"
-      ],
-      "minNeutronOS": "0.6.0",
-      "osRequirements": {
-        "capabilities": {
-          "appstore-dependency-lifecycle": 1,
-          "package-session": 1
-        },
-        "minimumVersion": "0.6.0",
-        "qtVersion": "6.8.2"
-      },
-      "requiresDeveloperMode": false,
-      "packageUrl": "NeutronOS-iOS-Studio-1.0.3.napp",
-      "icon": "icons/ios-studio.png",
-      "poster": "posters/ios-studio.png",
-      "size": 1247257,
-      "sha256": "b7b869b88b4a2e629c01a2e369baffef640541c2325a104cedb8c0d8fdaa8c76"
-    },
-    {
       "id": "ark-companion",
       "version": "1.0.0",
       "name": "NeutronArk",
@@ -341,6 +295,56 @@
       "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
       "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
       "appStoreManifestSignature": "signatures/NeutronMailHosting-1.1.2.manifest.sig"
+    },
+    {
+      "id": "ios-studio",
+      "name": "iOS Studio",
+      "version": "1.0.4",
+      "description": "Flutter and Flame development with the shared NeutronOS keyboard, Linux preview, secure IPA inspection and source export.",
+      "developer": "NeutronOS",
+      "category": "Development",
+      "platforms": [
+        "gemini"
+      ],
+      "architectures": [
+        "amd64"
+      ],
+      "permissions": [
+        "filesystem",
+        "controller",
+        "graphics",
+        "network"
+      ],
+      "debianDependencies": [
+        "python3",
+        "cmake",
+        "pkg-config",
+        "libqt6network6",
+        "clang",
+        "ninja-build",
+        "libgtk-3-dev",
+        "liblzma-dev",
+        "qml6-module-qtwayland-compositor"
+      ],
+      "minNeutronOS": "0.6.0",
+      "osRequirements": {
+        "capabilities": {
+          "appstore-dependency-lifecycle": 1,
+          "package-session": 1
+        },
+        "minimumVersion": "0.6.0",
+        "qtVersion": "6.8.2"
+      },
+      "requiresDeveloperMode": false,
+      "packageUrl": "NeutronOS-iOS-Studio-1.0.4.napp",
+      "icon": "icons/ios-studio.png",
+      "poster": "posters/ios-studio.png",
+      "size": 1253529,
+      "sha256": "55ef623fe1e227a10f1dfbd09b2273f0ef1f8b720178e1632d67f20314938200",
+      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
+      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
+      "appStoreManifestSignature": "signatures/NeutronOS-iOS-Studio-1.0.4.manifest.sig"
     }
   ]
 }
