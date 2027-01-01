@@ -250,53 +250,6 @@
       "appStoreManifestSignature": "signatures/NeutronRemoteManagement-2.0.1.manifest.sig"
     },
     {
-      "id": "neutronmail",
-      "version": "1.0.1",
-      "name": "Mail",
-      "description": "Read, write and search your mail with the controller. Works with Mail Hosting on this PC: stamps for every sender, drafts, attachments and time to undo.",
-      "platforms": [
-        "gemini"
-      ],
-      "architectures": [
-        "amd64"
-      ],
-      "category": "Productivity",
-      "debianDependencies": [
-        "bubblewrap",
-        "python3"
-      ],
-      "osRequirements": {
-        "minimumVersion": "0.5.5",
-        "qtVersion": "6.8.2",
-        "capabilities": {
-          "appstore-dependency-lifecycle": 1,
-          "controller-proxy": 1,
-          "package-session": 1,
-          "gemini-geometry": 1
-        }
-      },
-      "permissions": [
-        "controller",
-        "graphics",
-        "network",
-        "documents"
-      ],
-      "minNeutronOS": "0.5.5",
-      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
-      "madeForNeutronOS": true,
-      "kind": "app",
-      "developer": "NeutronOS",
-      "requiresDeveloperMode": false,
-      "icon": "icons/neutronmail.png",
-      "poster": "posters/neutronmail.png",
-      "size": 566166,
-      "sha256": "8b21bee20ab92be6590fa030227febf89cd182311e3c5fac0c413aa1814aed50",
-      "packageUrl": "NeutronMail-1.0.1.napp",
-      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
-      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
-      "appStoreManifestSignature": "signatures/NeutronMail-1.0.1.manifest.sig"
-    },
-    {
       "id": "neutronmailhosting",
       "version": "1.1.1",
       "name": "Mail Hosting",
@@ -341,6 +294,53 @@
       "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
       "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
       "appStoreManifestSignature": "signatures/NeutronMailHosting-1.1.1.manifest.sig"
+    },
+    {
+      "id": "neutronmail",
+      "version": "1.0.2",
+      "name": "Mail",
+      "description": "Read, write and search your mail with the controller. Works with Mail Hosting on this PC: stamps for every sender, drafts, attachments and time to undo.",
+      "platforms": [
+        "gemini"
+      ],
+      "architectures": [
+        "amd64"
+      ],
+      "category": "Productivity",
+      "debianDependencies": [
+        "bubblewrap",
+        "python3"
+      ],
+      "osRequirements": {
+        "minimumVersion": "0.5.5",
+        "qtVersion": "6.8.2",
+        "capabilities": {
+          "appstore-dependency-lifecycle": 1,
+          "controller-proxy": 1,
+          "package-session": 1,
+          "gemini-geometry": 1
+        }
+      },
+      "permissions": [
+        "controller",
+        "graphics",
+        "network",
+        "documents"
+      ],
+      "minNeutronOS": "0.5.5",
+      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "madeForNeutronOS": true,
+      "kind": "app",
+      "developer": "NeutronOS",
+      "requiresDeveloperMode": false,
+      "icon": "icons/neutronmail.png",
+      "poster": "posters/neutronmail.png",
+      "size": 576242,
+      "sha256": "a0774e4eb0cb27464c339828a3351f9ba65cf82fb6bc82b2b8e566fd2c514580",
+      "packageUrl": "NeutronMail-1.0.2.napp",
+      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
+      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
+      "appStoreManifestSignature": "signatures/NeutronMail-1.0.2.manifest.sig"
     }
   ]
 }
