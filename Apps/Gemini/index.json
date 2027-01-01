@@ -250,52 +250,6 @@
       "appStoreManifestSignature": "signatures/NeutronRemoteManagement-2.0.1.manifest.sig"
     },
     {
-      "id": "neutronmailhosting",
-      "version": "1.1.1",
-      "name": "Mail Hosting",
-      "description": "Look after your own mail server: turn it on and off, add mailboxes, change passwords, connect devices, check delivery and keep backups.",
-      "platforms": [
-        "gemini"
-      ],
-      "architectures": [
-        "amd64"
-      ],
-      "category": "Productivity",
-      "debianDependencies": [
-        "bubblewrap",
-        "python3"
-      ],
-      "osRequirements": {
-        "minimumVersion": "0.5.5",
-        "qtVersion": "6.8.2",
-        "capabilities": {
-          "appstore-dependency-lifecycle": 1,
-          "controller-proxy": 1,
-          "package-session": 1,
-          "gemini-geometry": 1
-        }
-      },
-      "permissions": [
-        "controller",
-        "graphics",
-        "network"
-      ],
-      "minNeutronOS": "0.5.5",
-      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
-      "madeForNeutronOS": true,
-      "kind": "app",
-      "developer": "NeutronOS",
-      "requiresDeveloperMode": false,
-      "icon": "icons/neutronmailhosting.png",
-      "poster": "posters/neutronmailhosting.png",
-      "size": 545234,
-      "sha256": "e91ff9558294a031501842ec50a843398b2cbe0d71a49690d647317ccf135c84",
-      "packageUrl": "NeutronMailHosting-1.1.1.napp",
-      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
-      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
-      "appStoreManifestSignature": "signatures/NeutronMailHosting-1.1.1.manifest.sig"
-    },
-    {
       "id": "neutronmail",
       "version": "1.0.2",
       "name": "Mail",
@@ -341,6 +295,52 @@
       "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
       "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
       "appStoreManifestSignature": "signatures/NeutronMail-1.0.2.manifest.sig"
+    },
+    {
+      "id": "neutronmailhosting",
+      "version": "1.1.2",
+      "name": "Mail Hosting",
+      "description": "Look after your own mail server: turn it on and off, add mailboxes, change passwords, connect devices, check delivery and keep backups.",
+      "platforms": [
+        "gemini"
+      ],
+      "architectures": [
+        "amd64"
+      ],
+      "category": "Productivity",
+      "debianDependencies": [
+        "bubblewrap",
+        "python3"
+      ],
+      "osRequirements": {
+        "minimumVersion": "0.5.5",
+        "qtVersion": "6.8.2",
+        "capabilities": {
+          "appstore-dependency-lifecycle": 1,
+          "controller-proxy": 1,
+          "package-session": 1,
+          "gemini-geometry": 1
+        }
+      },
+      "permissions": [
+        "controller",
+        "graphics",
+        "network"
+      ],
+      "minNeutronOS": "0.5.5",
+      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "madeForNeutronOS": true,
+      "kind": "app",
+      "developer": "NeutronOS",
+      "requiresDeveloperMode": false,
+      "icon": "icons/neutronmailhosting.png",
+      "poster": "posters/neutronmailhosting.png",
+      "size": 555446,
+      "sha256": "54638ef41057a63b76f77cb21cfd6eeed4d4383f127b4a3e6d0107e289c6383b",
+      "packageUrl": "NeutronMailHosting-1.1.2.napp",
+      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
+      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
+      "appStoreManifestSignature": "signatures/NeutronMailHosting-1.1.2.manifest.sig"
     }
   ]
 }
