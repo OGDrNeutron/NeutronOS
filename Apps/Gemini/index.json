@@ -345,6 +345,54 @@
       "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
       "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
       "appStoreManifestSignature": "signatures/NeutronOS-iOS-Studio-1.0.4.manifest.sig"
+    },
+    {
+      "id": "apploader",
+      "version": "1.0.0",
+      "name": "AppLoader",
+      "description": "Sign and install IPA files on your iPhone or iPad from the couch. Pick any IPA on this PC, see how many days each app has left, set up SideStore and LiveContainer, and manage your certificates and App IDs. Needs an Apple account and a USB cable. Free accounts can keep 3 apps on a device, and each works for 7 days before it needs a refresh. Uses the iLoader backend by nab138 (MIT). Not made by or connected to Apple or iLoader.",
+      "platforms": [
+        "gemini"
+      ],
+      "architectures": [
+        "amd64"
+      ],
+      "category": "Utilities",
+      "debianDependencies": [
+        "bubblewrap",
+        "python3",
+        "usbmuxd"
+      ],
+      "osRequirements": {
+        "minimumVersion": "0.5.5",
+        "qtVersion": "6.8.2",
+        "capabilities": {
+          "appstore-dependency-lifecycle": 1,
+          "controller-proxy": 1,
+          "package-session": 1,
+          "gemini-geometry": 1
+        }
+      },
+      "permissions": [
+        "controller",
+        "graphics",
+        "network",
+        "documents"
+      ],
+      "minNeutronOS": "0.5.5",
+      "appStoreSigner": "9CBD7135B91B3F59C29A4478E01854AE768C082E",
+      "madeForNeutronOS": true,
+      "kind": "app",
+      "developer": "NeutronOS",
+      "requiresDeveloperMode": false,
+      "icon": "icons/apploader.png",
+      "poster": "posters/apploader.png",
+      "size": 7683989,
+      "sha256": "a2d63bab694e478ce6e05a15fac6fabfe01a0bca7df56d7db860eb9e4b2f7f19",
+      "packageUrl": "AppLoader-1.0.0.napp",
+      "appStoreKey": "keys/app-store-9CBD7135B91B3F59C29A4478E01854AE768C082E.gpg",
+      "appStoreKeySha256": "362711a1514f56197f289a9e84c2697823b4f89308fdd32926efa610488129dd",
+      "appStoreManifestSignature": "signatures/AppLoader-1.0.0.manifest.sig"
     }
   ]
 }
